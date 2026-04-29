@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documen</title>
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- custom css file -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Jquery para buscador -->
+    <script src="js/jquery.js"></script>
+    <script src="js/jquery.dataTables.min.js"></script>
+
+
+    <script src="https://kit.fontawesome.com/6b9d781988.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    
+    <!-- header section starts -->
+
+    <header class="header">
+
+        <a href="#" class="logo">
+            <img src="img/logo.png" alt="">
+        </a>
+
+        <nav class="navbar">
+            <div id="close" class="fas fa-times" style="color: #0098f1;"></div>
+
+            <a href="#" class="nav_item">Inicio</a>
+            <a href="#todos" class="nav_item">Nosotros</a>
+            <a href="#card" class="nav_item">Testimonios</a>
+            <a href="#formularios" class="nav_item">Formulario</a>
+
+        </nav>
+
+        <div id="menu" class="fas fa-bars" style="color: #0098f1;"></div>
+
+    </header>
+
+    <!-- header section ends -->
+
+    <!-- home section starts -->
+
+    <section class="home">
+            <div class="content">
+                <h1 class="title">Garantizamos <span>la mejor cobertura</span> cobertura de salud <span>para vos y tu familia</span> </h1>
+                <p class="description">Somos Focus y junto a nuestros gestores queremos ascesorarte, trámite 100% online y gratuito.</p>
+                <a href="#formularios" class="btn">Completar Formulario</a>
+            </div>
+            
+            <div class="imagen-de-fondo">
+                <img src="img/imagenes de familia/familia.png" data-speed="-3" class="move">
+            </div>
+        </section>
+
+        <main>
+
+            <!----BUSCADOR----->
+            <div class="acomodar">
+                
+                <input type="search" id="input-search" onclick="mostrarClinicas();" placeholder="Buscar Clinica">
+                <script>
+                    function mostrarClinicas(){
+                        document.getElementById('tables').style.display = "block";
+                    }
+                    function ocultarClinicas(){
+                        document.getElementById('tables').style.display = "none"
+                    }
+                    </script>
+                <div class="content-search" id="tables">
+                    <div class="content-table">
+                        <table id="table">
+                            <thead>
+                                <tr>
+                                    <td></td>
+                                </tr>
+                            </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Colegiales+-+De+Alta+Complejidad/@-34.5770883,-58.4509458,15z/data=!4m6!3m5!1s0x95bcb5c2a72c90e7:0x9a88e921e1bdc581!8m2!3d-34.5770883!4d-58.4509458!16s%2Fg%2F1w96hx_2?entry=ttu">Sanatorio Colegiales - De Alta Complejidad - Conde 851, C1426AYQ DF</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Ciudad+de+la+Vida/@-34.6149782,-58.4013911,15z/data=!4m6!3m5!1s0x95bccae5be26cd59:0x2d1fe53c2c449d1d!8m2!3d-34.6149782!4d-58.4013911!16s%2Fg%2F11r8x97pg?entry=ttu">Clínica Ciudad de la Vida - Alberti 447, C1082AAI DF</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Grupo+Pediatrico/@-34.5705512,-58.4370517,15z/data=!4m2!3m1!1s0x0:0x3ecfc381deee016b?sa=X&ved=2ahUKEwjt_fPfxKuEAxXGrpUCHfTJB8cQ_BJ6BAgOEAA">Grupo Pediatrico - Av. Luis María Campos 726, C1426BOS DF</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Privada+La+Familia+San+Francisco+Solano/@-34.7793746,-58.3119102,15z/data=!4m2!3m1!1s0x0:0xddfa55151cb60070?sa=X&ved=2ahUKEwib-aHGzsyEAxXWrJUCHeX7D44Q_BJ6BAgPEAA">Clinica privada San Francisco Solano - C. 843 2416, B1881 Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+San+Juan/@-34.7141733,-58.3927922,15z/data=!4m2!3m1!1s0x0:0x6f63581c96a10ea9?sa=X&ved=2ahUKEwie1sHlzsyEAxVfqpUCHfdIBdoQ_BJ6BAgPEAA"></a>Sanatorio San Juan - 1826 Lanús Oeste Buenos Aires AR, Av. Hipólito Yrigoyen 5132, B1826 DQK</td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+del+Ni%C3%B1o+de+Quilmes/@-34.7159755,-58.2727938,15z/data=!4m2!3m1!1s0x0:0xfcaff627450debc2?sa=X&ved=2ahUKEwiqw4n4zsyEAxWsrpUCHROTCVsQ_BJ6BAgQEAA">Clinica Niño de Quilmes - Av. Gral. Lamadrid 444, B1878 Quilmes, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Nuevo+Sanatorio+Berazategui/@-34.7656157,-58.216223,15z/data=!4m2!3m1!1s0x0:0x6c8622bc71da2c74?sa=X&ved=2ahUKEwiJkJ-Lz8yEAxVNp5UCHbWcAokQ_BJ6BAgPEAA">Nuevo Sanatorio Berazategui - Av. 14 4123, B1884CUC Gran Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Avellaneda+Medical+Center/@-34.6613679,-58.370865,15z/data=!4m2!3m1!1s0x0:0xa73c3eefa1fc0104?sa=X&ved=2ahUKEwiVtsGhz8yEAxUcqJUCHQvMBMIQ_BJ6BAgREAA">Clínica Avellaneda Medical Cente - Juan Bautista Palaá 325, B1870 Avellaneda, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Regional+Avellaneda+UOMRA/@-34.6654715,-58.3777938,15z/data=!4m6!3m5!1s0x95bcccae0ea64273:0x2c57a827c7726091!8m2!3d-34.6654715!4d-58.3777938!16s%2Fg%2F11b8_5j0wt?entry=ttu">Sanatorio Regional Avellaneda UOMRA - Av. Hipólito Yrigoyen 670, Avellaneda, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Santa+Clara+%7C+Florencio+Varela/@-34.8150108,-58.2717709,15z/data=!4m6!3m5!1s0x95a3297ad7053bd1:0x30522f00c36343f6!8m2!3d-34.8150108!4d-58.2717709!16s%2Fg%2F1tdvqy00?entry=ttu">Clínica Santa Clara | Florencio Varela - General Juan M. de Pueyrredón 349, Gral. Juan M. de Pueyrredón 396, Florencio Varela, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Santa+Clara+%7C+Quilmes/@-34.7074787,-58.2981248,15z/data=!4m2!3m1!1s0x0:0xa80a16a47fe2beec?sa=X&ved=2ahUKEwjH8YfYz8yEAxUrqJUCHVVfBIgQ_BJ6BAgPEAA">Clínica Santa Clara | Quilmes - Ayacucho 1048, Don Bosco, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Calchaqu%C3%AD/@-34.7290279,-58.2993246,15z/data=!4m2!3m1!1s0x0:0xd5659646aa741e0c?sa=X&ved=2ahUKEwjzr6rqz8yEAxWXpZUCHenfDrgQ_BJ6BAgREAA">Clínica Calchaquí - Av. Calchaquí 24, B1879 Quilmes, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Santa+Clara+%7C+Quilmes/@-34.7074787,-58.2981248,15z/data=!4m6!3m5!1s0x95a3320c05d0d13f:0xa80a16a47fe2beec!8m2!3d-34.7074787!4d-58.2981248!16s%2Fg%2F11c31tx8y4?entry=ttu">Clínica Santa Clara | Quilmes Ayacucho 1048, Don Bosco, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Santa+Clara+%7C+Florencio+Varela/@-34.8150108,-58.2717709,15z/data=!4m6!3m5!1s0x95a3297ad7053bd1:0x30522f00c36343f6!8m2!3d-34.8150108!4d-58.2717709!16s%2Fg%2F1tdvqy00?entry=ttu">Clínica Santa Clara | Florencio Varela - General Juan M. de Pueyrredón 349, Gral. Juan M. de Pueyrredón 396, Florencio Varela, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Regional+Avellaneda+UOMRA/@-34.6654715,-58.3777938,15z/data=!4m6!3m5!1s0x95bcccae0ea64273:0x2c57a827c7726091!8m2!3d-34.6654715!4d-58.3777938!16s%2Fg%2F11b8_5j0wt?entry=ttu">Sanatorio Regional Avellaneda UOMRA - Av. Hipólito Yrigoyen 670, Avellaneda, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Avellaneda+Medical+Center/@-34.6613679,-58.370865,15z/data=!4m6!3m5!1s0x95a3335320d5f217:0xa73c3eefa1fc0104!8m2!3d-34.6613679!4d-58.370865!16s%2Fg%2F1tt0s9cv?entry=ttu">Clínica Avellaneda Medical Center - Juan Bautista Palaá 325, B1870 Avellaneda, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+San+Juan/@-34.7141733,-58.3927922,15z/data=!4m6!3m5!1s0x95bccd2024b039af:0x6f63581c96a10ea9!8m2!3d-34.7141733!4d-58.3927922!16s%2Fg%2F11fj48kqw4?entry=ttu">Sanatorio San Juan - 1826 Lanús Oeste Buenos Aires AR, Av. Hipólito Yrigoyen 5132, B1826 DQK</a></td>
+                            </tr>  
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Nuevo+Sanatorio+Berazategui/@-34.7656157,-58.216223,15z/data=!4m2!3m1!1s0x0:0x6c8622bc71da2c74?sa=X&ved=2ahUKEwinp4SLuOOEAxUpppUCHXu7DZkQ_BJ6BAgPEAA">Nuevo Sanatorio Berazategui - Av. 14 4123, B1884CUC Gran Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+del+Ni%C3%B1o+de+Quilmes/@-34.7159755,-58.2727938,15z/data=!4m6!3m5!1s0x95a32e0f6426077b:0xfcaff627450debc2!8m2!3d-34.7159755!4d-58.2727938!16s%2Fg%2F1tf61gk4?entry=ttu">Clínica del Niño de Quilmes- Av. Gral. Lamadrid 444, B1878 Quilmes, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+San+Juan/@-34.7141733,-58.3927922,15z/data=!4m6!3m5!1s0x95bccd2024b039af:0x6f63581c96a10ea9!8m2!3d-34.7141733!4d-58.3927922!16s%2Fg%2F11fj48kqw4?entry=ttu">Sanatorio San Juan - 1826 Lanús Oeste Buenos Aires AR, Av. Hipólito Yrigoyen 5132, B1826 DQK</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Privada+La+Familia+San+Francisco+Solano/@-34.7793746,-58.3119102,15z/data=!4m2!3m1!1s0x0:0xddfa55151cb60070?sa=X&ved=2ahUKEwibi9vSuOOEAxWmpZUCHYqrBRcQ_BJ6BAgPEAA">Clínica Privada La Familia San Francisco Solano - C. 843 2416, B1881 Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Colegiales+-+De+Alta+Complejidad/@-34.5770883,-58.4509458,15z/data=!4m2!3m1!1s0x0:0x9a88e921e1bdc581?sa=X&ved=2ahUKEwij9c7AueOEAxUgpJUCHfseDGYQ_BJ6BAgREAA">Sanatorio Colegiales - De Alta Complejidad - Conde 851, C1426AYQ Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Santa+B%C3%A1rbara+(SSB)/@-34.6607684,-58.4451544,15z/data=!4m2!3m1!1s0x0:0x3a9786fd9b0b74d4?sa=X&ved=2ahUKEwi116P1ueOEAxVZpZUCHWyHCUoQ_BJ6BAgREAA">Sanatorio Santa Bárbara (SSB) - Portela 2975, C1437BZK Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+de+la+Esperanza/@-34.6121538,-58.4663565,15z/data=!4m2!3m1!1s0x0:0x4aeb028dd6c123ef?sa=X&ved=2ahUKEwiak7-ZuuOEAxUAqpUCHZaSCdIQ_BJ6BAgPEAA">CLÍNICA DE LA ESPERANZA - Tres Arroyos 2060, C1416DDF Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Policl%C3%ADnico+Central+UOM/@-34.6130551,-58.4140418,15z/data=!4m2!3m1!1s0x0:0x6ae4188bd001ea31?sa=X&ved=2ahUKEwjj98e0uuOEAxXCqpUCHZNaBsQQ_BJ6BAgQEAA">UOM Central - Av. Hipólito Yrigoyen 3352, C1208 Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/SOCDUS+S.A./@-34.6135941,-58.3901436,15z/data=!4m6!3m5!1s0x95bccadc153fa96f:0xac2d19088172dc5e!8m2!3d-34.6135941!4d-58.3901436!16s%2Fg%2F1tj7g7dq?entry=ttu">SOCDUS S.A. - Av. Belgrano 1683 3º, C1093 Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Modelo+Lan%C3%BAs/@-34.7108037,-58.3925102,15z/data=!4m6!3m5!1s0x95bccd3d35b767e9:0x297608fe463758f7!8m2!3d-34.7108037!4d-58.3925102!16s%2Fg%2F1tfrt391?entry=ttu">Clínica Modelo Lanús - Av. Hipólito Yrigoyen 4835, C1207 Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/CRUZ+BLANCA/@-34.7042904,-58.3933269,15z/data=!4m2!3m1!1s0x0:0x3bed65e56d17d598?sa=X&ved=2ahUKEwj_z5Ofu-OEAxUkpZUCHYddBnsQ_BJ6BAgPEAA">CRUZ BLANCA - E. Del Valle Iberlucea 2835, B1826 DTG, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Boedo+SRL+(internacion)/@-34.758848,-58.4039642,15z/data=!4m6!3m5!1s0x95bcd292234cfcc3:0xc0df913adf2a2b3f!8m2!3d-34.758848!4d-58.4039642!16s%2Fg%2F1hc6md1y9?entry=ttu">Clínica Boedo SRL (internacion) - Mariano Boedo 549, Lomas de Zamora, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+del+Ni%C3%B1o+y+la+Familia/@-38.0024936,-57.5514372,15z/data=!4m2!3m1!1s0x0:0x91a0c6d2b343d3e?sa=X&ved=2ahUKEwjpluODvOOEAxXTp5UCHfSTBwsQ_BJ6BAhFEAA">Clínica del Niño y la Familia - Av. Colón 2749, B7606BWB Mar del Plata, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Solano+-+Instituto+M%C3%A9dico+Modelo/@-34.7783768,-58.3137776,15z/data=!4m2!3m1!1s0x0:0x7388f23e597501cc?sa=X&ved=2ahUKEwjk372fvOOEAxVPpZUCHXYIDfAQ_BJ6BAgQEAA">Sanatorio Solano - Instituto Médico Modelo - C. 841 2469, B1881 Quilmes, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Centro+M%C3%A9dico+Nogoy%C3%A1+Sede+Norte+GBA/@-34.4718185,-58.6553921,15z/data=!4m6!3m5!1s0x95bca36b78b98545:0x40e90521a847d126!8m2!3d-34.4718185!4d-58.6553921!16s%2Fg%2F11sv5by9js?entry=ttu">Centro Médico Nogoyá Sede Norte GBA - Av. Hipólito Yrigoyen 2218, B1618 El Talar, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Privada+Fatima+Sa/@-34.3513955,-58.7967309,15z/data=!4m2!3m1!1s0x0:0x6aa34f539d6eb25e?sa=X&ved=2ahUKEwj4nNWnvuOEAxXQupUCHcuVBgkQ_BJ6BAgQEAA">Clínica Privada Fatima Sa - DVD, Spadaccini 1084, B1625 Belén de Escobar, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Augusto+Timoteo+Vandor/@-34.1581026,-58.9573075,15z/data=!4m6!3m5!1s0x95bb724851dfb3cd:0xddddf5e1fa74b964!8m2!3d-34.1581026!4d-58.9573075!16s%2Fg%2F11bw46sfrq?entry=ttu">Sanatorio Augusto Timoteo Vandor - Gral. Belgrano 76, Campana, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Santa+Clara+%7C+Z%C3%A1rate/@-34.1005453,-59.0180948,15z/data=!4m2!3m1!1s0x0:0x456f53dfed58e106?sa=X&ved=2ahUKEwiPso7sv-OEAxWSppUCHTVxAG8Q_BJ6BAgPEAA">Clínica Santa Clara | Zárate - Hipólito Yrigoyen 523, B2800JZK Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Sagrado+Coraz%C3%B3n+Don+Torcuato/@-34.4989177,-58.6407347,15z/data=!4m6!3m5!1s0x95bca18e0a76519b:0x22380cc4c409685b!8m2!3d-34.4989177!4d-58.6407347!16s%2Fg%2F1tfkxhdn?entry=ttu">Clínica Sagrado Corazón Don Torcuato - Av. Ángel T. de Alvear 650, B1611ELR ELR, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Privada+Fatima+Sa/@-34.3513955,-58.7967309,15z/data=!4m6!3m5!1s0x95bb61b984648c49:0x6aa34f539d6eb25e!8m2!3d-34.3513955!4d-58.7967309!16s%2Fg%2F11cpj8h3j2?entry=ttu">Clínica Privada Fatima Sa - DVD, Spadaccini 1084, B1625 Belén de Escobar, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/PREP+Policl%C3%ADnico+Regional+Eva+Per%C3%B3n+UOM+Matanza/@-34.6498245,-58.5636,15z/data=!4m6!3m5!1s0x95bcc7dd7d207a53:0xa806497bc8d48de9!8m2!3d-34.6498245!4d-58.5636!16s%2Fg%2F11cn5mlj93?entry=ttu">PREP Policlínico Regional Eva Perón UOM Matanza - Av. de Mayo 980, Ramos Mejía, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Figueroa+Paredes+Salud+Consultorio+Externo+-+Shopping+Cat%C3%A1n/@-34.7636215,-58.6190119,15z/data=!4m2!3m1!1s0x0:0x63683de8aded5c19?sa=X&ved=2ahUKEwihjMKWweOEAxWrmZUCHQbrDzUQ_BJ6BAgQEAA">Figueroa Paredes Salud Consultorio Externo - Shopping Catán - Av. Brig. Gral. Juan Manuel de Rosas 14457, B1759 González Catán, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Privado+Mariano+Acosta/@-34.7228569,-58.7906228,15z/data=!4m2!3m1!1s0x0:0x3bd9f7357b0f3f43?sa=X&ved=2ahUKEwidprjCweOEAxUArJUCHVrRAmgQ_BJ6BAgQEAA">Sanatorio Privado Mariano Acosta - Tres Sargentos 540, B1724CKB Mariano Acosta, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Figueroa+Paredes+Salud+-+Cl%C3%ADnica+Laferrere/@-34.734609,-58.6228973,15z/data=!4m10!1m2!2m1!1ssanatorio+figueroa+paredes!3m6!1s0x95bcc433bd1a4e99:0x852caa073eaa26dd!8m2!3d-34.734609!4d-58.6038429!15sChpzYW5hdG9yaW8gZmlndWVyb2EgcGFyZWRlc5IBEGdlbmVyYWxfaG9zcGl0YWzgAQA!16s%2Fg%2F1w2y_mld?entry=ttu">Figueroa Paredes Salud - Clínica Laferrere - Av. Brig. Gral. Juan Manuel de Rosas 10841, B1757FPF Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+San+Juan+Bautista/@-34.6938888,-58.6932747,15z/data=!4m6!3m5!1s0x95bcc0585f3b1cbf:0xb19c5bac0ba8514!8m2!3d-34.6938888!4d-58.6932747!16s%2Fg%2F11c3sqq2m0?entry=ttu">Sanatorio San Juan Bautista - Av. Eva Perón 4855 B1716, B1716 Libertad, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Instituto+M%C3%A9dico+Aguero/@-34.6704674,-58.6121943,15z/data=!4m6!3m5!1s0x95bcc711d048bee1:0xaa9b1d31e9c618f0!8m2!3d-34.6704674!4d-58.6121943!16s%2Fg%2F11hyl661fv?entry=ttu">Instituto Médico Aguero - Azul 1831, B1708 Morón, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Hospital+Privado+Nuestra+Se%C3%B1ora+de+la+Merced/@-34.5835498,-58.6635385,13z/data=!4m10!1m2!2m1!1shospital+privado+nuestra+se%C3%B1ora+de+la+merced!3m6!1s0x95bcb9bb21142dbb:0x42a116b60f567b92!8m2!3d-34.5835498!4d-58.5873208!15sCi1ob3NwaXRhbCBwcml2YWRvIG51ZXN0cmEgc2XDsW9yYSBkZSBsYSBtZXJjZWSSARBwcml2YXRlX2hvc3BpdGFs4AEA!16s%2Fg%2F11bbrqqv9q?entry=ttu">Hospital Privado Nuestra Señora de la Merced - Julio Besada 6969, B1683 Martín Coronado, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Mariano+Moreno/@-34.6489779,-58.7891812,17z/data=!4m10!1m2!2m1!1sclinica+mariano+moreno!3m6!1s0x95bc94546f212bcf:0xbb81027322bbd5ef!8m2!3d-34.6492131!4d-58.7870092!15sChZjbGluaWNhIG1hcmlhbm8gbW9yZW5vkgEObWVkaWNhbF9jbGluaWPgAQA!16s%2Fg%2F1tksjzvl?entry=ttu">Clínica Mariano Moreno - Uruguay 146, B1744 AJD, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Clinica+Quir%C3%BArgica+Oeste/@-34.6434212,-58.5861065,15z/data=!4m6!3m5!1s0x95bcc7e52a2102fb:0x45f8cb1f882340b!8m2!3d-34.6434212!4d-58.5861065!16s%2Fg%2F11v3q55bx3?entry=ttu">Clinica Quirúrgica Oeste - Av. Rivadavia 15577, Haedo, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+Privado+San+Mauricio+SRL/@-34.7708926,-58.6449517,15z/data=!4m2!3m1!1s0x0:0x6b2c389f5477b403?sa=X&ved=2ahUKEwi58tb-w-OEAxXcppUCHeKwC2wQ_BJ6BAhKEAA">Sanatorio Privado San Mauricio SRL - Sáenz 456, B1759DLJ González Catán, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Hospital+Dr.+Alberto+Duhau/@-34.5241486,-58.7527759,15z/data=!4m6!3m5!1s0x95bc97f6235865cb:0x292467ca6b21e0dd!8m2!3d-34.5241486!4d-58.7527759!16s%2Fg%2F1tdl79l6?entry=ttu">Hospital Dr. Alberto Duhau - Gral. Lavalle 2066, B1665BRH Gran Buenos Aires, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Cl%C3%ADnica+Nuestra+Se%C3%B1ora+de+F%C3%A1tima/@-34.4607039,-58.9102197,15z/data=!4m6!3m5!1s0x95bc9ccf75faed65:0x4029907df54de564!8m2!3d-34.4607039!4d-58.9102197!16s%2Fg%2F11c2pcnt99?entry=ttu">Clínica Nuestra Señora de Fátima - Centro AR, Victor Vergani 830, B1629 ALJ, Provincia de Buenos Aires</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.google.com/maps/place/Sanatorio+UOM+San+Mart%C3%ADn/@-34.5405315,-58.5967105,13z/data=!4m10!1m2!2m1!1ssanatorio+regional+de+san+martin!3m6!1s0x95bcb77676e3b895:0x44df1c6937cc20da!8m2!3d-34.5806257!4d-58.5376194!15sCiBzYW5hdG9yaW8gcmVnaW9uYWwgZGUgc2FuIG1hcnRpbloiIiBzYW5hdG9yaW8gcmVnaW9uYWwgZGUgc2FuIG1hcnRpbpIBDm1lZGljYWxfY2xpbmljmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJrYUY5TE5qWm5SUkFC4AEA!16s%2Fg%2F11c52t5t5h?entry=ttu">Sanatorio UOM San Martín - 18 de Diciembre de 1856 1848, San Martín, Provincia de Buenos Aires</a></td>
+                            </tr>
+    
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="buscar">
+            <div class="todo">
+                <div class="titulo">
+                    <h1>Seleccioná la clinica o sanatorio de tu<br>
+                        zona o localidad</h1>
+                </div>
+                <div class="descripcion">
+                    <p><i class="fa-solid fa-triangle-exclamation"></i> Para buscar la clinica o sanatorio tenés que escribir el nombre o domicilio</p>
+                </div>
+                <div class="clinicas">
+                    <div class="uno">
+                        <p>✅ Clinicas de alto nivel</p>
+                        <p>✅ Excelentes profesionales</p>
+                        <p>✅ Atención inmediata</p>
+                    </div>
+                </div>
+                <div class="complet">
+                    <a href="#formularios" style="z-index: 10000;">Completar Formulario</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="num">
+            <div class="number">
+                <h1>+ </h1><h1 id="numero1"></h1>
+                <p>Mas de 300 personas <br>
+                   satisfechas con la  <br>asesorias de Focus</p>
+            </div>
+            <div class="number">
+                <h1>+ </h1><h1 id="numero2"></h1>
+                <p>Mas de 30 Gestores <br>
+                   trabajando para que <br>
+                   vos tengas la mejor <br>
+                   cobertura medica</p>
+            </div>
+            <div class="number">
+                <h1>+ </h1><h1 id="numero3"> </h1>
+                <p id="card">Mas de 300 personas <br>
+                   eligieron a Focus</p>
+            </div>
+        </div>
+    <!------TESTIMONIOS DE PERSONAS------>
+    <div class="card">
+        <div class="cards">
+            <div class="image">
+                <img src="img/Captura de pantalla 2024-03-09 221227.png" alt="">
+            </div>
+            <div class="name">
+                <h1>Julia Flores</h1>
+            </div>
+                <div class="texto">
+                <p>La verdad me siento muy <br> conforme con la atención, <br> he tenido que atender a <br> mi nene y los especialistas <br> han sido muy empáticos y profesionales. Y ni hablar de <br> la asesora que siempre está atenta a mis dudas.</p>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="image">
+                <img src="img/Captura de pantalla 2024-03-09 221720.png" alt="">
+            </div>
+            <div class="name">
+                <h1>Lorenzo Linares</h1>
+            </div>
+                <div class="texto">
+                <p>Fue la mejor decisión que tomé al ingresar a esta cobertura médica; tuve que atenderme un finde y todo de 10. Super recomiendo salud profesional.</p>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="image">
+                <img src="img/Captura de pantalla 2024-03-09 221945.png" alt="">
+            </div>
+            <div class="name">
+                <h1>Pablo Gómez</h1>
+            </div>
+                <div class="texto">
+                <p>Soy Pablo y no tuve que moverme de mi casa para hacer el trámite, la asesora Victoria lo completó todo por whatsapp y lo mejor que fue gratuito. Además que fue re sencillo y solo con foto de mi recibo de sueldo.</p>
+            </div>
+        </div>
+    </div>
+    <!----IMAGENES OFRECIENDO SERVICIOS---->
+    <div class="grid-container">
+        <div
+          class="grid-item" 
+          style="background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('img/servicios/Ambulancia.png');">
+          <div class="titles">
+              <p>Telemedicina</p>
+          </div>
+          <div class="text">
+              <p> Las emergencias pueden suceder a cualquier hora y en cualquier momento, te ofrecemos telemedicina las 24 horas del dia los 365 dias del año.</p>
+          </div>
+      </div>
+        <div
+          class="grid-item"
+          style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('img/servicios/odontologia.jpg');">
+          <div class="titles">
+              <p>Odontologia</p>
+          </div>
+          <div class="text">
+              <p>Te ofrecemos una cobertura al 100% en odontologia general, ademas de red de consultorios propia.</p>
+          </div>
+        </div>
+  
+        <div
+          class="grid-item"
+          style="background-image: linear-gradient(rgba(0, 0, 0, 0.49), rgba(0, 0, 0, 0.507)), url('img/servicios/descuentosfarmacia_40_.png');">
+          <div class="titles">
+              <p>Descuentos</p>
+          </div>
+          <div class="text">
+              <p>Disfrutá de los descuentos en tus medicamentos desde el 40% hasta el 100%.</p>
+          </div>
+        </div>
+        <div
+          class="grid-item"
+          style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('img/servicios/clinicas.jpg');">
+        <div class="titles">
+          <p>Clinicas y Sanatorios</p>
+        </div>
+        <div class="text">
+          <p>Amplia selección de clinicas y sanatorios en tu zona con los mejores especialistas. ¿Qué esperas para acceder a nuesros planes?</p>
+        </div>
+      </div>
+      </div>
+
+      <!-----TIPOS DE PLANES----->
+      <div class="formulario">
+        <div class="containers">
+            <div class="image">
+                <img src="una-familia-feliz-en-casa-sonriendo-.jpg.webp" class="image" alt="">
+            </div>
+            <div class="title">
+                <h1 style="color: white;">Plan oro</h1>
+            </div>
+            <div class="textose">
+                <p>Las mejores clinicas de tu zona</p>
+                <p>Cobertura medica para el titular y su familia</p>
+                <p>Atención de alto nivel</p>
+                <p>
+                    <a href="planes/CARTILLA ORO SP MAR23 (9).pdf" style="color: rgb(255, 255, 255);" download="Cartilla Plan Oro">Descargar cartilla plan oro</a>
+                </p>
+              </div>
+            <div class="comple">
+                <a href="#formularios" class="comple">
+                    Completar Formulario
+                </a>
+            </div>
+        </div>
+        <!----FORMULARIO PLATA---->
+        <div class="containers">
+            <div class="image">
+                <img src="una-familia-feliz-en-casa-sonriendo-.jpg.webp" class="image" alt="">
+            </div>
+            <div class="title">
+                <h1 style="color: #BEBEBE;">Plan plata</h1>
+            </div>
+            <div class="textose">
+                <p>Amplia selección de clinicas</p>
+                <p>Cobertura medica para el titular y su familia</p>
+                <p>Atención en todas las especialidades</p>
+                <p>
+                  <a href="planes/CARTILLA PLATA SP MAR23 (1).pdf" style="color: rgb(255, 255, 255);" download="Cartilla Plan Plata">Descargar cartilla plan plata</a>
+              </p>
+            </div>
+            <div class="comple">
+                <a href="#formularios" class="comple" id="todos">
+                    Completar Formulario
+                </a>
+            </div>
+        </div>
+    </div>
+      <!---DISEÑO DE MISION Y VISION---->
+
+      <div class="todos">
+        <div class="primero">
+            <div class="icon">
+                <i class="fa-solid fa-rocket"></i>
+            </div>
+            <div class="mision">
+                <h1>Misión</h1>
+            </div>
+            <div class="descriptivo">
+                <p>Facilitar el acceso de las <br>
+                   personas en relación de <br>
+                   dependencia en Argentina <br>
+                   a servicios de salud de <br>
+                   calidad a través de obras <br>
+                   sociales. Garantizando que <br>
+                   cada individuo tenga la <br>
+                   cobertura adecuada para <br>
+                   cuidar su bienestar y el de <br>
+                   su familia.</p>
+            </div>
+        </div>
+        <div class="primero">
+            <div class="icon">
+                <i class="fa-regular fa-lightbulb" style="background-color: #01ced3;"></i>
+            </div>
+            <div class="mision">
+                <h1>Visión</h1>
+            </div>
+            <div class="descriptivo">
+                <p>Visualizamos un futuro <br>
+                   donde cada empleado en <br>
+                   relación de dependencia en <br>
+                   Argentina tenga acceso sin <br>
+                   complicaciones a servicios <br>
+                   de salud de calidad. <br>
+            </div>
+        </div>
+        <div class="primero">
+            <div class="icon">
+                <i class="fa-brands fa-react""></i>
+            </div>
+            <div class="mision">
+                <h1>Valores</h1>
+            </div>
+            <div class="descriptivo">
+                <ul>
+                    <li>Transparencia y ética</li>
+                    <li>Innovación continua</li>
+                    <li>Enfoque en el cliente</li>
+                    <li id="formularios">Colaboración y trabajo <br> en equipo</li>
+                </ul>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="formularios">
+        <div class="titulo-formulario">
+            <h1 style="font-weight: 200;">¿Querés la mejor <FONT color="blue">Cobertura médica</FONt>?¡Completá el formulario y nos contactaremos con vos!</h1>
+            </div>
+            <div
+            class="imagen-de-formulario"
+            style="background-image: linear-gradient(rgba(179, 179, 179, 0.707), rgba(195, 195, 195, 0.507)), url('Captura\ de\ pantalla\ 2024-02-27\ 170422\ \(1\).png');">
+            <div class="titlese">
+                <p></p>
+            </div>
+            <div class="texte">
+                <p>Completá el formulario y nos contactaremos con vos!</p>
+            </div>
+          </div>
+          <div class="formulario-inputs">
+        <form action="correo.php" method="POST">
+                    <input class="input" type="text" name="nombre" placeholder="Nombre Completo" required>
+                    <input class="input" type="email" name="email" placeholder="Email" required>
+                    <input class="input" type="number" name="numero" placeholder="Telefono Celular" maxlength="10" oninput="if(this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" required>
+                    <input class="input" type="number" name="dni" placeholder="DNI (Sin puntos ni comas)" maxlength="8" oninput="if(this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" required>
+                    <input class="input" type="number" name="edad" placeholder="Edad" maxlength="2" oninput="if(this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" required>
+                    <input class="input" type="checkbox" name="" id="" required><p style="color: #0098f1;" onclick="mostrar();" id="button">He leido y acepto los terminos y condiciones</p>
+
+                    
+                    <script>
+                        function mostrar(){
+                            document.getElementById('terminos').style.display = "block";
+                        }
+                        function ocultar(){
+                            document.getElementById('terminos').style.display = "none"
+                        }
+                        </script>
+
+                    <button onclick="enviar()">Enviar Formulario</button>
+        </form>
+                    <div id="terminos">
+                        <p class="principal">Términos y condiciones generales de uso del Sitio
+                            El acceso y utilización del sitio web www.focussalud.website  (el “Sitio”) se regirá por los Términos y Condiciones (los “Términos y Condiciones”) que aquí se detallan. Será obligación y responsabilidad de cualquier persona que desee acceder y/o utilizar el Sitio (el “Usuario” o en plural los “Usuarios”), leer atentamente los Términos y Condiciones, puesto que su utilización presumirá el conocimiento y la aceptación previa de estos Términos y Condiciones.
+                            Cualquier persona que no acepte estos Términos y Condiciones, los cuales tienen carácter obligatorio y vinculante, deberá abstenerse de utilizar el Sitio. Focussalud.websiten podrá revisar y modificar estos Términos y Condiciones en cualquier momento haciendo públicos en el Sitio los términos modificados. Todos los términos modificados entrarán en vigor a los 10 (diez) días de su publicación. Dentro de los 5 (cinco) días siguientes a la publicación de las modificaciones introducidas, el Usuario deberá comunicar por e-mail a contacto focusgestoresdesalud@gmail.com si no acepta las mismas; en ese caso quedará disuelto el vínculo contractual y será inhabilitado como Usuario. Vencido este plazo, se considerará que el Usuario acepta los nuevos términos y el contrato continuará vinculando a ambas partes.
+                            Queda prohibido violar o intentar violar la seguridad del Sitio, incluyendo sin limitar: (i) acceder o intentar acceder a datos no provistos para el Usuario; (ii) disponer, administrar y/o suministrar cualquier comando que afecte la vulnerabilidad del sistema, red o medidas de seguridad; e (iii) intentar interferir o modificar de cualquier modo los servicios o contenidos provistos en el Sitio.
+                            El Sitio proporciona información relevante y de interes para el Usuario en materia de salud y coberturas de salud. El Sitio proporciona esta información de manera independiente y en ningún caso se entenderá que actúa en representación de ninguna otra marca que pudiera estar mencionada, como ser prestadores de servicios de medicina prepaga y obras sociales, como cualquier otra. Es por eso que el Sitio, incorpora hipervínculos a otros sitios web. Estos hipervínculos son provistos únicamente con la finalidad de facilitar al Usuario el acceso a los mismos. En ningún caso se entenderá que son patrocinados por Focussalud ni que Focussalud sea responsable por el contenido de los mismos. El acceso a tales sitios web será bajo riesgo exclusivo del Usuario como se detalla en la sección siguiente.
+                        </p>
+                        <p class="extras">   
+                            Asimismo el Sitio le brinda la posibilidad al Usuario, al solicitar su cotización, de otorgar sus datos para que los prestadores de medicina prepaga y obras sociales, lo puedan contactar.
+                            Como condición esencial para acceder y/o utilizar el Sitio, el Usuario se obliga a: (i) proveer información verdadera, correcta, actual y completa acerca de su persona del modo en que le sea requerido en los formularios dispuestos a ese efecto; (ii) actualizar y mantener actualizados los datos aportados a fin de que Focussalud conserve los mismos veraces, correctos, actuales y completos. El suministro de datos o informaciones falsas, inexactas, desactualizadas o incompletas, o si existieran elementos para sospechar que los datos o informaciones aportadas por el Usuario fueran falsas, inexactas, desactualizadas o incompletas, focussalud podrá suspender o impedir el acceso al Sitio y negarle el acceso y uso presente o futuro de los contenidos o servicios provistos en el Sitio.
+                            Condiciones de utilización del Sitio
+                            El Sitio, tiene como único objeto facilitar a los Usuarios la búsqueda y acceso a la información disponible en Internet, pone a disposición de los Usuarios dispositivos técnicos de enlace, directorios, buscadores, herramientas de búsqueda o cualquier otro tipo de vinculación telemática. Esto permite a los Usuarios acceder a sitios de Internet pertenecientes a, y/o gestionados por Terceros (en adelante los “Sitios Enlazados”). Focussalud no ofrece ni comercializa por sí ni por medio de terceros los productos y servicios disponibles en los Sitios Enlazados.
+                            El Usuario acepta y entiende que Internet contiene materiales de todo tipo, editados y no editados. Focussalud no controla previamente, aprueba, vigila ni hace propios los productos, y servicios, contenidos, información, datos, archivos, productos y cualquier clase de material existente en los Sitios Enlazados.En consecuencia, su acceso, o el de su grupo familiar, a estos materiales es considerado a su exclusivo riesgo. El Usuario, por tanto, debe extremar la prudencia en la valoración y utilización de los servicios, información, datos, archivos, productos y cualquier clase de material existente en los Sitios Enlazados.Focussalud no asume ningún tipo de responsabilidad por los daños y perjuicios de cualquier clase que puedan deberse a:
+                        </p>
+                        <p class="extras">
+
+                            a) el funcionamiento, disponibilidad, accesibilidad o continuidad de los sitios enlazados;
+                            b) el mantenimiento de los servicios, información, datos, archivos, productos y cualquier clase de material existente en los sitios enlazados;
+                            c) la prestación o transmisión de los servicios, información, datos, archivos, productos y cualquier clase de material existente en los sitios enlazados;
+                            d) la calidad, licitud, fiabilidad y utilidad de los servicios, información, datos, archivos, productos y cualquier clase de material existente en los sitios enlazados, y de los servicios prestados por terceros a través del Sitio.
+                            Solicitar Cotización
+                            Al momento de solicitar tu asesoramiento es obligatorio completar el formulario en todos sus campos con datos válidos para poder utilizar los servicios que brinda FocusSalud. El Usuario deberá completarlo con su información personal de manera exacta, precisa y verdadera (“Datos Personales”) y asume el compromiso de actualizar los Datos Personales conforme resulte necesario. FocusSalud no se responsabiliza por la certeza de los datos personales provistos por sus Usuarios. Los Usuarios garantizan y responden, en cualquier caso, de la veracidad, exactitud, vigencia y autenticidad de los datos personales ingresados.
+                            Fallas en el sistema
+                        </p>                     
+                        <p class="extras">
+                            FocusSalud no se responsabiliza por cualquier daño, perjuicio o pérdida causados al Usuario por fallas en el sistema, en el servidor o en Internet. Los Usuarios no podrán imputarle responsabilidad alguna ni exigir pago por lucro cesante, en virtud de perjuicios resultantes de dificultades técnicas o fallas en los sistemas o en Internet. FocusSalud no garantiza el acceso y uso continuado o ininterrumpido de su Sitio.
+                            El sistema puede eventualmente no estar disponible debido a dificultades técnicas o fallas del servicio de Internet, o por cualquier otra circunstancia ajena a FocusSalud. En tales casos se procurará restablecerlo con la mayor celeridad posible sin que por ello pueda imputársele algún tipo de responsabilidad.
+                            Privacidad de la información
+                            
+                            Los Usuarios prestan su expreso consentimiento para que sus datos personales sean recolectados y tratados por FocusSalud de acuerdo a lo establecido en su Política de Privacidad (ver abajo), por la Ley N° 25.326 y concordantes y bajo las condiciones generales y particulares que se detallan a continuación: (i) serán recopilados por MiObraSocial individualmente y en sus respectivas bases de datos, (ii) serán utilizados a los fines de la prestación del servicio. Los datos personales que el Usuario provea deberán ser personales y exactos quedando expresamente prohibida la provisión de datos inexactos o de terceros.
+                            Propiedad Intelectual
+                            
+                            Los contenidos, logos, marcas, imágenes, sonidos y nombres comerciales provistos a través del Sitio son propiedad exclusiva de FocusSalud y/o en su caso de terceras empresas. En consecuencia, ningún Usuario y/o visitante del Sitio podrá copiar, distribuir o en modo alguno utilizar los mismos para una finalidad distinta a la indicada en el Sitio.
+                            El uso de los contenidos, logos, marcas, imágenes, sonidos y nombres comerciales no pueden destinarse a usos no autorizados expresamente por FocusSalud. En ningún caso, los visitantes o Usuarios del Sitio podrán utilizar los mismos para usos comerciales ni públicos.
+                            Condiciones Generales
+                        </p> 
+                        <p class="extras">
+                            El acceso al Sitio o a sus contenidos puede no ser legalmente admitido para ciertas personas o bajo la legislación aplicable en ciertos países o jurisdicciones. En todos los casos, el acceso y/o la utilización de los servicios que lo componen es a exclusivo riesgo del Usuario.
+                            La falta o demora por parte de FocusSalud en el ejercicio de sus derechos no se interpretará como una dispensa del derecho de FocusSalud a ejercer o ejecutar las acciones o remedios legales que pudieren corresponderle. El ejercicio parcial o incompleto de tales derechos, acciones o remedios en modo alguno impedirá su ejercicio posterior completo.
+                            En caso que cualquier disposición de los presentes Términos y Condiciones fuera declarada ilegal, nula o inaplicable por cualquier tribunal competente, tal declaración de ilegalidad, nulidad o inaplicabilidad afectara en modo alguno la plena vigencia de las demás disposiciones de los presentes Términos y Condiciones.
+                            Los presentes Términos y Condiciones, así como sus enmiendas y modificaciones se regirán y serán interpretadas de acuerdo a la Ley de la República Argentina.
+                            FocusSalud no será responsable por aquellas transmisiones electrónicas que estén incompletas, sean confusas o tuvieran errores, ni por cualquier otro desperfecto técnico que las mismas pudieran tener con motivo o en ocasión de su envío o recepción. La información suministrada reviste carácter de declaración jurada, por lo tanto, al completar el formulario electrónico, el solicitante declara y garantiza que, toda información proporcionada en la solicitud es correcta y verdadera. Los datos que se completen en el formulario, implican una licencia de uso y conservación a favor de FocusSalud.
+                            Gratuidad
+                            
+                            El Sitio es un buscador o guía comparativa gratuita. Las clínicas y sanatorios, características de los planes y coberturas y demás información que aparece en el Sitio, son de carácter meramente orientativo y en ningún caso vinculante.
+                            
+                            FocusSalud actúa como mero intermediario.
+                            El Usuario reconoce y acepta que MiObraSocial no es parte en ninguna operación, no puede asegurar que un Usuario completará una operación ni podrá verificar la identidad o Datos Personales ingresados por los Usuarios.
+                            Legislación Aplicable
+                        </p>
+                        <p class="extras">
+                            Cualquier controversia que se derive o esté relacionada con estos Términos y Condiciones estará sujeta a una revisión y tomara como sugerencia la opinión del usuario.
+                            
+                            FocusSalud protege la privacidad de sus usuarios
+                            
+                            Esta Política de Privacidad (en adelante “Esta Política”) explica como FocusSalud (en adelante “FOCUSSALUD”) conserva, trata y utiliza su información personal recolectada cuando usted ingresa sus datos en https://www.focussalud.website y solicita un asesoramiento. La solicitud de una asesoramiento constituye su aceptación expresa a esta política.
+                            
+                            Esta Política explica nuestras prácticas en las siguientes áreas:
+                        </p>
+                        <p class="extras">
+
+                            La naturaleza de Identificación Personal (en adelante “IIP”) que conservamos acerca de usted y la forma en que dicha información es utilizada.
+                            La naturaleza, frecuenta y propósito de cualquier divulgación de su IIP que podamos hacer, incluyendo el tipo de personas o entidades a las cuales la divulgación pudiera ser realizada.
+                            El tiempo durante el cual mantenemos su IIP.
+                            La forma en que usted podrá ejercer sus derechos de acceso, actualización, modificación y/o supresión de su IIP.
+                            Los derechos que le confiere la Ley 25.326 de Protección de los Datos Personales y otras normas relevantes en esta materia.
+                            Dado que usted podría adquirir o utilizar servicios y productos provistos por otras compañías a través de la utilización de su usuario de esta Política dejará de aplicar en la adquisición de aquellos productos o utilización de aquellos servicios. Le recomendamos que lea las políticas de privacidad de dichos sitios Web.
+                            
+                            Si usted tiene dudas o preguntas acerca de esta Política u otros asuntos, puede contactarnos en forma gratuita al correo electrónico contacto  focusgestoresdesalud@gmail.com
+                            su sitio web https://www.focussalud.website Dicha información es proporcionada por los usuarios de manera libre y a los fines de poder solicitar una cotización y utilizar los servicios propuestos por nosotros.
+                        </p>
+                        <p class="extras">
+
+                            
+                            Utilizamos la información de los usuarios para prestar nuestro servicio a dichos usuarios.
+                            
+                            Cuándo compartimos información de los usuarios con terceros
+                            Compartimos información de los usuarios con terceros siempre que sea necesario para llevar a cabo la prestación del servicio o las actividades vinculadas al servicio.
+                            
+                            Sus alternativas en cuanto a nuestra retención y uso de información de los usuarios
+                            Esta política, que aquí consiente, nos permite guardar el total de la información por usted dada.
+                            
+                            Por cuánto tiempo mantenemos la información de los usuarios
+                            Mantenemos la información de los usuarios mientras se encuentre dado de alta el usuario a fin de prestar adecuadamente el servicio. Una vez que la información no sea necesaria para estos propósitos, y a menos que exista una solicitud extraordinaria para preservarla, destruimos la información del usuario.
+                        </p>
+                        <p class="extras">
+
+                            
+                            Cómo protegemos la seguridad de su información
+                            Tomamos las medidas razonablemente necesarias para proteger su información de usuario mediante la utilización de tecnologías de seguridad y procedimientos  que limitan, en la manera de lo posible el acceso a nuestras bases de datos.
+                            
+                            Ahora bien, ningún sistema es completamente seguro ni libre de errores. Nosotros no podemos ofrecer garantizar completamente la seguridad de su información de usuario.
+                            
+                            El acceso a su información y sus derechos
+                            Usted puede obtener acceso a su información de usuario, así como también actualizar o corregir cualquier error en dicha información o bien solicitar la supresión de la misma de nuestras bases de datos contactándonos en forma gratuita mediante el envío de correo electrónico a contacto focusgestoresdesalud@gmail.com
+                        </p>
+                        <p class="extras">
+                            
+                            
+                            Es importante destacar que la Ley 25.326 de Protección de Datos Personales regula nuestras prácticas en lo concerniente al almacenamiento y utilización de su información de usuario. En este sentido, el artículo 14 inciso 3 de la Ley 25.326 destaca que los titulares de los datos personales tienen la facultad de ejercer el derecho de acceso a estos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un interés legítimo al efecto y el artículo 27 inc. 3 ordena que el titular podrá en cualquier momento solicitar el retiro o bloqueo de su nombre de los bancos de datos.
+                            
+                            Cambios a esta política
+                            Nos reservamos el derecho de realizar cambios a la presente política en cualquier momento. Comentarios o preguntas acerca de esta política pueden ser enviados por correo electrónico a contacto de focusgestoresdesalud@gmail.com</p>
+                        </p>
+                        <input type="checkbox" id="btn">
+                        <label for="btn"></label>
+                        <button onclick="ocultar()" style="left: 70px; top: -15px;">Ocultar</button>
+                    </div>            
+        </div>
+    </div>
+
+    <a href="https://api.whatsapp.com/send?phone=5491151745096" class="btn-wsp" target="_blank">
+	    <i class="fa fa-whatsapp" aria-hidden="true"></i>
+	</a>
+
+    <script src="js/search.js"></script>
+        
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content-container">
+                <h3 class="website-logo" style="color: white;">Focus gestores de salud</h3>
+                <span class="footer-info">+54 9 11 5174 5096</span>
+                <span class="footer-info">focusgestoresdesalud@gmail.com</span>
+            </div>
+            <div class="footer-menus">
+                <div class="footer-content-container">
+                    <span class="menu-title">menu</span>
+                    <a href="" class="menu-item-footer">Inicio</a>
+                    <a href="#todos" class="menu-item-footer">Nosotros</a>
+                    <a href="#card" class="menu-item-footer">Testimonios</a>
+                    <a href="#formularios" class="menu-item-footer">Formulaio</a>
+                </div>
+            </div>
+            
+            <div class="footer-content-container">
+                <span class="menu-title" style="color: white;">Seguinos en nuestras redes</span>
+                <div class="social-container">
+                    <a href="" class="social-link" style="text-decoration: none; color: white;">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-container">
+            <span class="copyright" style="color: white;">Copyright 2021 - 2024, focussalud.website. todos los derechos reservados.</span>
+        </div>
+    </footer>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js"></script>
+        
+    <!-- custom js file -->
+    <script src="js/script.js"></script>
+</body>
+</html>
